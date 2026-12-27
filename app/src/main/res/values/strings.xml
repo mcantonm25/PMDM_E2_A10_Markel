@@ -1,3 +1,23 @@
 <resources>
     <string name="app_name">Bidaia agentzia</string>
+    <string name="hasiera_title">Bidaia agentzia</string>
+    <string name="btn_gehitu_bidaia">Gehitu bidaia</string>
+    <string name="btn_ezabatu_bidaia">Ezabatu bidaia</string>
+    <string name="btn_ikusi_bidaiak">Ikusi bidaiak</string>
+
+    <string name="label_helmuga">Helmuga</string>
+    <string name="label_herrialdea">Herrialdea</string>
+    <string name="label_iraupena">Iraupena (egunak)</string>
+    <string name="label_deskribapena">Deskribapena</string>
+    <string name="btn_gorde">Gorde bidaia</string>
+    <string name="error_campos">Bete derrigorrezko eremuak balio egokiekin.</string>
+
+    <string name="ezabatu_argibidea">Aukeratu ezabatu nahi duzun bidaia:</string>
+    <string name="btn_ezabatu">Ezabatu</string>
+    <string name="zerrenda_hutsik">Ez dago bidaiarik erregistratuta.</string>
+    <string name="egunak_format">%1$d egun</string>
+
+    <string name="cd_welcome_image">Hasierako bidaia irudia</string>
+    <string name="cd_bg_pattern">Atzeko planoaren patroia</string>
+    <string name="cd_back">Atzera</string>
 </resources>
